@@ -1,4 +1,4 @@
-# Welcome to the Ara3D Development Wikiw
+# Welcome to the Ara3D Development Wiki
 
 ## Guiding Principles 
 
@@ -24,6 +24,7 @@ First rule is: know the code base and reuse it, follow its style, and refactor i
 
 ## Various guidelines: 
 
+* Prefer Var over explicitly typed variable declarations
 * If a function can be broken up into small static functions that could be reused then do it 
 * Static functions must be marked as static
 * When adding documentation for a function or class, only use a summary (delete auto-generated parameter, return, and type-parameter entries)
