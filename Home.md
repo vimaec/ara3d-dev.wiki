@@ -32,7 +32,6 @@ First rule is: know the code base and reuse it, follow its style, and refactor i
 * Structs must be immutable 
 * Classes are much preferred to be immutable
 * Prefer fluent syntax where it makes sense (makes auto-complete nicer)
-* Think twice before 
 * Try to avoid hard-code paths 
 * Prefer Expression-body syntax for properties and functions 
 * Don't use internal 
@@ -40,7 +39,8 @@ First rule is: know the code base and reuse it, follow its style, and refactor i
 * Maximum one line of continuous white-space
 * When a function is longer, try to group the statement into logical groups with single line comments
 * Avoid useless or self-explanatory functions
-* If a function does two independent things, then it is a g
+* If a function does two independent things, then it is a candidate for being refactored into a function that calls two separate functions
+* Aim to remove as much as possible state shared between functions
 * Virtual functions should be avoided as much as possible
 * Prefer interfaces 
 * As much as possible code should exist on interface extension functions, so that it as reusable as possible
